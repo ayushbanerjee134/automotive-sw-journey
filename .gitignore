@@ -54,3 +54,8 @@ dkms.conf
 # debug information files
 *.dwo
 week01/hello
+week01/sizes
+week01/fixed
+week01/overflow
+week01/operators
+week01/day2_exercises
